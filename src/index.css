@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #09090B;
+    color: #F4F4F6;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(34, 34, 42, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 34, 42, 0.45) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
